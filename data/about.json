@@ -1,0 +1,34 @@
+{
+ "region": "서울 서대문구 신촌동",
+ "nameEn": "Yonsei University",
+ "added": "2026-10-16",
+ "rank": 6,
+ "total": 337,
+ "nearby": [
+  {
+   "code": "EWHA",
+   "campus": "이화여자대학교",
+   "km": 0.8
+  },
+  {
+   "code": "CHUGYE",
+   "campus": "추계예술대학교",
+   "km": 1.4
+  },
+  {
+   "code": "SOGANG",
+   "campus": "서강대학교",
+   "km": 1.7
+  },
+  {
+   "code": "MJU",
+   "campus": "명지대학교 인문캠퍼스",
+   "km": 1.9
+  },
+  {
+   "code": "MTU",
+   "campus": "감리교신학대학교",
+   "km": 2.1
+  }
+ ]
+}
